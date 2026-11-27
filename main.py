@@ -328,10 +328,8 @@ class DailyReflectPlugin(Star):
 
 
     def _write_mood(self, mood: str, energy: str, focus: str, his_mood: str) -> None:
-        """把月玉自己的心境写到 self_model 插件的 mood.json。"""
-        target = Path(
-            r"E://QQBot//astrbot//data//plugin_data//astrbot_plugin_self_model//mood.json"
-        )
+        """把心境写到本插件自己的数据目录（不跨插件写，符合持久化规范）。"""
+        target = DATA_DIR / "mood.json"
         payload = {
             "updated": datetime.now().strftime("%Y-%m-%d %H:%M"),
             "mood": mood or "平静",
