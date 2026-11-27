@@ -1,0 +1,37 @@
+{
+  "session_list": {
+    "type": "list",
+    "default": ["aiocqhttp:FriendMessage:你的QQ号"],
+    "description": "要复盘的会话（unified_msg_origin），默认是老板私聊"
+  },
+  "reflect_time": {
+    "type": "string",
+    "default": "23:30",
+    "description": "每天复盘时间，HH:MM"
+  },
+  "min_messages": {
+    "type": "int",
+    "default": 6,
+    "description": "当天消息少于这个数就跳过，避免空跑"
+  },
+  "max_chars": {
+    "type": "int",
+    "default": 9000,
+    "description": "喂给模型的聊天记录最大字符数（取末尾）"
+  },
+  "keep_days": {
+    "type": "int",
+    "default": 14,
+    "description": "未完成事项保留天数，超时自动清理"
+  },
+  "push_summary": {
+    "type": "bool",
+    "default": false,
+    "description": "复盘完成后是否给老板发一条摘要"
+  },
+  "owner_sender_id": {
+    "type": "string",
+    "default": "你的QQ号",
+    "description": "记忆归属的发送者 ID"
+  }
+}

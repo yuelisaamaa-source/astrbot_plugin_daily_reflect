@@ -1,0 +1,6 @@
+name: astrbot_plugin_daily_reflect
+display_name: 每日回顾
+desc: 每天固定时间复盘对话，压成状态与待办，写入长期记忆并维护未完成清单。
+version: "1.1.0"
+author: 月璃
+repo: "https://github.com/yuelisaamaa-source/astrbot_plugin_daily_reflect"
